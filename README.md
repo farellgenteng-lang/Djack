@@ -1,2 +1,2 @@
 # Djack
-menghapus pembayaran 
+tambahkan pembayaran
